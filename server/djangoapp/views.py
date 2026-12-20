@@ -41,6 +41,7 @@ def login_user(request):
         data = {"userName": username, "status": "Authenticated"}
     return JsonResponse(data)
 
+
 # Create a `logout_request` view to handle sign out request
 def logout_request(request):
     logout(request)  # Terminate user session
@@ -48,6 +49,7 @@ def logout_request(request):
     return JsonResponse(data)
 
 # ...
+
 
 # Create a `registration` view to handle sign up request
 @csrf_exempt
@@ -87,9 +89,11 @@ def registration(request):
 
 # ...
 
+
 # # Update the `get_dealerships` view to render the index page with
 # a list of dealerships
-# Update `get_dealerships` to render all dealerships by default, or filter by state
+# Update `get_dealerships` to render all dealerships by default,
+# or filter by state
 def get_dealerships(request, state="All"):
     if state == "All":
         endpoint = "/fetchDealers"
@@ -140,7 +144,6 @@ def add_review(request):
         return JsonResponse({"status": 403, "message": "Unauthorized"})
 
 
-
 def get_cars(request):
     count = CarMake.objects.filter().count()
     print(count)
@@ -149,5 +152,8 @@ def get_cars(request):
     car_models = CarModel.objects.select_related('car_make')
     cars = []
     for car_model in car_models:
-        cars.append({"CarModel": car_model.name, "CarMake": car_model.car_make.name})
+        cars.append({
+            "CarModel": car_model.name,
+            "CarMake": car_model.car_make.name,
+        })
     return JsonResponse({"CarModels": cars})
