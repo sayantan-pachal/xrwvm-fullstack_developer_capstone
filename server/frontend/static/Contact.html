@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Best Cars</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    .contact-card {
+      width: 85%;
+      margin: 3% auto 4%;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+    .contact-banner-img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+    }
+    .contact-layout {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem 0;
+    }
+    .contact-visual {
+      flex: 1 1 240px;
+      max-width: 320px;
+      text-align: center;
+      padding-right: 1rem;
+      border-right: 2px solid #e2e8f0;
+    }
+    .contact-visual img {
+      max-width: 220px;
+      width: 100%;
+      height: auto;
+    }
+    .contact-details {
+      flex: 1 1 320px;
+      max-width: 520px;
+      text-align: left;
+      line-height: 1.6;
+    }
+    .contact-item {
+      margin-bottom: 0.9rem;
+    }
+    .contact-label {
+      display: block;
+      font-weight: 700;
+      color: #0e7490;
+      margin-bottom: 0.1rem;
+    }
+    .contact-value {
+      color: #334155;
+      margin: 0;
+    }
+    .contact-value a {
+      color: #0d6efd;
+      text-decoration: none;
+    }
+    .contact-value a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      .contact-visual {
+        border-right: none;
+        border-bottom: 2px solid #e2e8f0;
+        padding-right: 0;
+        padding-bottom: 1.25rem;
+      }
+      .contact-details {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+    <div class="container-fluid">
+      <h2 style="padding-right: 5%;">Dealerships</h2>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/about/">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" style="font-size: larger;" href="/contact/">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="card contact-card">
+    <div class="banner" name="contact-header" style="text-align: center; margin-bottom: 1rem;">
+      <h1>Contact Us</h1>
+      <p style="color: #475569; max-width: 720px; margin: 0.5rem auto 1rem;">
+        Have a question about a dealership branch, vehicle availability, or financing? Reach out to the Best Cars team using any channel below.
+      </p>
+    </div>
+
+    <img class="contact-banner-img" src="/static/cars.jpeg" alt="Best Cars dealership showroom lot">
+
+    <div class="contact-layout">
+      <div class="contact-visual">
+        <img src="/static/contactus.png" alt="Best Cars customer support icon">
+        <p style="color: #64748b; margin-top: 0.75rem; font-size: 0.95rem;">
+          Mon - Sat: 9:00 AM - 7:00 PM EST<br>
+          Sunday: 10:00 AM - 5:00 PM EST
+        </p>
+      </div>
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <span class="contact-label">Contact Customer Service</span>
+          <p class="contact-value"><a href="mailto:support@bestcars.com">support@bestcars.com</a></p>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">Contact our National Advertising Team</span>
+          <p class="contact-value"><a href="mailto:nationalsales@bestcars.com">nationalsales@bestcars.com</a></p>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">Contact our Public Relations Team</span>
+          <p class="contact-value"><a href="mailto:pr@bestcars.com">pr@bestcars.com</a></p>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">Contact the Best Cars Offices</span>
+          <p class="contact-value">+1 (312) 611-1111</p>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">Become a Best Cars Dealer</span>
+          <p class="contact-value"><a href="mailto:growwithbestcars@bestcars.com">growwithbestcars@bestcars.com</a></p>
+        </div>
+
+        <div class="contact-item" style="margin-bottom: 0;">
+          <span class="contact-label">Headquarters Address</span>
+          <p class="contact-value">4250 Lakeshore Drive, Suite 400, Chicago, IL 60613, USA</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
