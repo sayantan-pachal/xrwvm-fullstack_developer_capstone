@@ -1,0 +1,8 @@
+[33mb691573[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Add dealer views, review endpoints, and post_review helper
+[33m87c1516[m Add analyze_review_sentiments in restapis.py
+[33me0d07f8[m Implement get_request helper in restapis.py
+[33m39d06e1[m Add CarMake/CarModel models, admin registration, populate script, and get_cars view
+[33m1b46a30[m Add CarMake and CarModel models and register in admin
+[33me6d00e7[m Implement dealership API endpoints in app.js
+[33m5ff3f68[m Add user registration view and Register.jsx page
+[33maf40ad4[m Add Contact Us page and route
